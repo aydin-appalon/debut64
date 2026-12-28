@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Библиотека дебютов · Шахматы</title>
+<meta name="description" content="Ищите дебюты по названию, позиции или ходам. Разбирайте варианты и планы обеих сторон.">
+<meta name="theme-color" content="#f4f6fa">
+<link rel="icon" type="image/svg+xml" href="/debut64/assets/icon.svg">
+
+<link rel="stylesheet" href="/debut64/assets/style-4LBH4XFL.css">
+<script src="/debut64/assets/app-QFNTCBRW.js" defer></script>
+</head>
+<body>
+<header id="rail"></header>
+<div id="shade" aria-hidden="true"></div>
+<div id="mobile"></div>
+<p id="fault" role="alert" hidden></p>
+<noscript>Для работы шахматного тренажёра включите JavaScript в браузере.</noscript>
+<main id="home" hidden></main>
+<main id="play" hidden>
+  <div id="playtop"></div>
+  <section id="center" aria-label="Доска">
+    <div id="opponent" class="participant"></div>
+    <div class="stage"><div id="bar" role="img"><i></i></div><div id="board"></div></div>
+    <div id="status" class="participant" aria-live="polite"></div>
+    <div id="controls"></div>
+  </section>
+  <aside id="inspector" aria-label="Помощник и ходы">
+    <div id="panels" role="group" aria-label="Панель партии"></div>
+    <div id="inscroll">
+      <div id="right"></div>
+      <div id="left" hidden></div>
+    </div>
+  </aside>
+</main>
+<main id="library" hidden>
+  <p id="libload" class="cload">Загружаю библиотеку…</p>
+  <div id="catalog" hidden>
+    <div id="libtop" class="ctop">
+      <p id="libcount" class="ccount"></p>
+      <div class="find"><label class="sr" for="libq">Поиск дебюта</label><input id="libq" type="search" autocomplete="off" placeholder="Название, ловушка, код ECO или ходы: 1. e4 c5"><button data-do="lib-pos" data-k="pos">Найти по позиции</button></div>
+      <div id="libdaily" class="cdaily"></div>
+      <div id="libsets" class="csets" role="group" aria-label="Подборки"></div>
+    </div>
+    <button id="libfold" class="cfold" data-do="lib-filters">Фильтры</button>
+    <div class="libgrid"><aside id="libfilters" class="cfilters" aria-label="Фильтры"></aside><section id="librows" aria-label="Дебюты"></section></div>
+  </div>
+  <div id="opening" class="study" hidden>
+    <div id="oleft" class="sleft"><div id="oboardbox" class="sboard"><div class="stage"><div id="obar" class="sbar" role="img"><i></i></div><div id="oboard"></div></div><div id="octl" class="sctl"></div></div><div id="oinfo" class="sinfo" aria-live="polite"></div></div>
+    <div id="oright" class="sright"><div id="ohead" class="shead"></div><div id="otabs" class="stabs" role="tablist" aria-label="Разделы разбора"></div><div id="obody" class="sbody" role="tabpanel"></div></div>
+  </div>
+</main>
+<main id="lab" hidden></main>
+<main id="rep" hidden></main>
+<main id="games" hidden></main>
+<main id="drill" hidden></main>
+<dialog id="dialog"></dialog>
+</body>
+</html>
